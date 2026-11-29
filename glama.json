@@ -1,0 +1,18 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["rogeroliveira84"],
+  "name": "IBGE MCP by Kyrodata",
+  "description": "The whole IBGE, one smart connection: every public API of IBGE (Brazil's official statistics agency), searchable and validated through Kyrodata. 14 read-only tools: search and describe SIDRA tables (about 9,300), read their values with the query validated first, official IBGE codes for all 5,571 municipalities, territorial boundaries (GeoJSON), IBGE Cidades indicators, country indicators, CNAE activity codes, Census first names, the release calendar, survey metadata, publications, the IBGE News Agency and geodetic services. Every answer cites its source. Remote at https://mcp.kyrodata.com/ibge; on the official registry as com.kyrodata/ibge. Unofficial: not affiliated with or endorsed by IBGE.",
+  "keywords": [
+    "ibge",
+    "brazil",
+    "sidra",
+    "census",
+    "statistics",
+    "open-data",
+    "geodata",
+    "cnae",
+    "municipalities",
+    "remote-mcp"
+  ]
+}
